@@ -59,3 +59,16 @@ define fun2 as closure< ( u8, u8 ) returns u16 > = bind( fun, 8 )
 print( fun( 1, 2 ) )   // 3 
 print( fun2( 8 ) )     // 16
 ```
+
+```
+def test as u8 = 42
+
+select test
+   case 42
+      print( "Entered 42" )
+   end
+   case else
+      print( "Did not enter 42" )
+   end
+end
+```
