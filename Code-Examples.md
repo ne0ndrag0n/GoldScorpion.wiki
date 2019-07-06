@@ -32,3 +32,18 @@ else
    print( "assert failed" )
 end
 ```
+
+```
+import Platform.SMD.System
+import bind from Function.Utils
+
+function add( x as u8, y as u8 ) returns u16
+   return x + y
+end
+
+define fun as closure< ( u8, u8 ) returns u16 > = add
+define fun2 as closure< ( u8, u8 ) returns u16 > = bind( fun, 8 )
+
+print( fun( 1, 2 ) )   // 3 
+print( fun2( 8 ) )     // 16
+```
