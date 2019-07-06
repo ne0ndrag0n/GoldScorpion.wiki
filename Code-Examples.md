@@ -10,6 +10,18 @@ define counter as u8
 for counter from 0 to 10
    print( counter )
 end
+
+counter = 0
+
+while counter < 10
+   print( counter )
+end
+
+counter = 0
+
+do
+   print( counter )
+while counter < 10
 ```
 
 ```
