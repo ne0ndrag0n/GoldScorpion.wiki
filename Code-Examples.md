@@ -72,3 +72,12 @@ select test
    end
 end
 ```
+
+```
+def point as pointer<u8> = 0x00FF
+def val as u8 = @point
+
+print( val ) // random garbage
+@point = 42
+print( @point ) // 42
+```
